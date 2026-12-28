@@ -1,4 +1,4 @@
-FROM ruby
+FROM ruby:4.0
 
 COPY Gemfile /Gemfile
 COPY Gemfile.lock /Gemfile.lock
